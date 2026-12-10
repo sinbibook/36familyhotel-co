@@ -82,12 +82,10 @@
    BREAKPOINT: 960px (태블릿)
    =========================== */
 @media screen and (max-width: 960px) {
+  /* 예약 · YBS 묶음은 이 폭부터 숨긴다 — 예전엔 우측 하단에 떠 있었다.
+     우측 하단 버튼은 js/trip-float-buttons.js 의 예약하기 · 상담하기가 맡는다(전 template-* 공통). */
   .header-reserve-btns {
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    gap: 10px;
-    z-index: 100;
+    display: none !important;
   }
 
   .header {
